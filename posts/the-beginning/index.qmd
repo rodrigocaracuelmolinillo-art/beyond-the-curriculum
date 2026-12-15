@@ -1,32 +1,130 @@
 ---
-title: "Compilation of knowledge"
-description: "A resume of my actual knowledge"
+title: "Compilation of Knowledge"
+description: "An overview of my current knowledge and a starting point for my independent learning journey."
 author: "Rodrigo"
 date: "2026-12-15"
 categories:
+  - Independent Learning
+  - Academic Progress
   - Introduction
 ---
 
-## Beyond the Classroom
 
-*Write your introduction here.*
+# Compilation of Knowledge
 
-## Who Am I?
+Hi! This is the first blog post I'm publishing on this website, so I'd like you to get to know me a little better.
 
-*Introduce yourself and your interests.*
+If you're here, you're probably interested in learning, which is part of our very human nature. So don't be afraid of being called a nerd for exploring the world we all live in and following your curiosity.
 
-## My Approach to Learning
+For most of my childhood, I spent a lot of time playing video games as a way to escape reality. However, I eventually realised that this was not how I wanted to live my life, and I remembered my younger self, eager to learn everything he could about the world, guided by pure curiosity.
 
-*Describe your philosophy of learning.*
+After gradually rediscovering that curiosity at the age of 15, I realised that school alone wasn't enough for what I wanted to learn. Although schools can offer additional support to gifted students, teachers have to deal with many students and cannot always devote enough time to someone who simply wants to "know more".
 
-## The Purpose of This Blog
+That's my perspective on learning. Interesting, huh?
 
-*Explain why you want to document your progress.*
+After almost a year of learning independently, one of the things I missed the most was having a clear path to follow. I had to explore different branches of knowledge, look for suitable textbooks and compare their contents.
 
-## What Can You Expect?
+There are a few subjects I'd like to talk about and share my experiences with you.
 
-*Introduce your future publications.*
+## Mathematics — Beyond Numbers and Formulas
 
-## The Beginning of a Journey
+I had always been good at maths since I was a kid and rarely needed to study it outside school, so I was surprised to discover a whole ocean of mathematical branches that I had never heard of.
 
-*Write your final reflection.*
+I first started with "Marea Verde", an educational initiative that provides free learning materials, including resources that can help students prepare for the Spanish PAU (*Prueba de Acceso a la Universidad*), a university entrance examination in Spain.
+
+I found a ton of documents explaining different topics, which I found relatively easy to work through in about a month. I then practised some past exam papers and was pleased with my results. However, I still felt that something was missing.
+
+After doing some more research, I discovered OpenStax, a website offering a wide range of educational materials, including textbooks on precalculus and calculus. I worked through these resources and marked them as completed on my personal learning roadmap.
+
+I was surprised by how much material from the following two years of school I had managed to cover in just two months, so I decided to explore university-level mathematics.
+
+At first, I was completely lost. There are so many different ways to approach mathematics that I ended up exploring several university-level courses and resources, including MIT's materials on linear algebra and calculus.
+
+[Add the specific textbooks, courses and mathematical topics you have explored.]
+
+### Mathematical Olympiads — A Different Way of Thinking
+
+A completely different approach to mathematics, and one that many people are unfamiliar with, can be found in mathematical Olympiads.
+
+Unlike conventional school mathematics, these competitions place greater emphasis on logical reasoning, creativity and problem-solving rather than the direct application of formulas. Of course, knowing certain mathematical techniques is essential, but it often takes a splash of creativity to combine them and find an elegant solution.
+
+I had never explored this type of mathematics in depth before participating in the October Mathematics Contest, where I finished in fourteenth place. I was particularly pleased with this result considering my limited two weeks preparation.
+
+This experience made me realise how different mathematical problem-solving can be from simply working through a textbook. It also helped me identify areas in which I still need to improve.
+
+After this result, I've set myself an ambitious goal: winning the local mathematical Olympiad. To work towards it, I intend to solve problems from previous editions, learn new problem-solving techniques and develop my ability to construct rigorous mathematical proofs.
+
+Regardless of the final result, I believe that preparing for these competitions will help me develop a deeper and more creative understanding of mathematics.
+
+## Physics — Understanding the World Through Mathematics
+
+I started studying physics after working through the mathematics materials from Marea Verde. I began with the first volume of OpenStax's physics textbook, which, in my opinion, contains a ton of examples, great explanations and a wide variety of exercises.
+
+I learnt a lot from this book, as my previous physics education at secondary school had only covered a relatively small part of the subject. I had to start thinking about problems from a physicist's perspective, which I found particularly enjoyable.
+
+After that, I became concerned about gaps in my mathematical foundations, so I decided to wait until I felt better prepared to start the second volume.
+
+At some point, I grew tired of studying only mathematics, so I thought about what I enjoyed most about physics: mechanics.
+
+After doing some research, I decided to focus more specifically on classical mechanics and found several interesting resources, including:
+
+[Add the classical mechanics textbooks and documents you are currently using.]
+
+I'm still working through these materials, so I'll probably write a future blog post about some of the interesting concepts I discover along the way.
+
+## Computer Science — Turning Ideas into Reality
+
+I started programming when I was 12 because I wanted to become a computer engineer, but I progressed quite slowly because I lacked motivation.
+
+At first, I was simply learning the basics of Python through a course my parents had paid for: Python Tutor.
+
+Slowly but steadily, by the age of 15, I had developed a fairly good foundation in Python. I then started learning Pygame and watching YouTube tutorials on web development so that I could create my own website.
+
+I built it after spending a few months learning HTML and SQL. However, it was almost identical to the one shown in the tutorial, so I don't consider it original enough to share here.
+
+After building that website, I worked on a Tetris project with a friend. I'm currently becoming more comfortable with Java and SciPy while learning JavaScript and TypeScript, hoping to build something more complex on my own in the future.
+
+I mainly use official documentation and online resources to learn these technologies, although I'm still exploring whether there are more effective ways to learn them.
+
+If you know any particularly useful resources, I'd love to hear your recommendations!
+
+## Connecting the Dots
+
+You may be wondering what the purpose behind all this studying is, and that's a reasonable question.
+
+I'm trying to build a solid foundation before exploring the subject I'd really like to study: computational neuroscience.
+
+This is a complex field that requires a deep understanding of several disciplines, as it brings together mathematics, computer science, physics and biology.
+
+Another question you might ask is: why am I not studying much biology yet?
+
+Although understanding the biological mechanisms of the nervous system is essential to computational neuroscience, I've decided to prioritise mathematical and computational foundations for now.
+
+Eventually, I'll also need to study neurobiology and neuronal physiology to understand what the computational models are actually attempting to explain.
+
+## How Do I Actually Learn?
+
+I don't follow a fixed learning method, as I tend to adapt my approach to the subject.
+
+Before starting, I usually look at a brief outline of what I'm going to learn to get a general understanding of the topic. Then, I tend to follow these steps:
+
+- Try to solve problems independently, even when I have no idea how to approach them.
+- Work through textbooks, taking breaks to create my own exercises and think about how the concepts could be applied in practice.
+- Solve a ton of creative and challenging problems rather than relying exclusively on repetitive exercises.
+- Revisit chapters when necessary and explore questions that are not answered in the book.
+
+Of course, this method is still a work in progress. What works for me might not necessarily work for everyone, and different subjects often require different approaches.
+
+## What's Next?
+
+I still have a long way to go before achieving my goals, but I don't want to give up on the curiosity that I rediscovered.
+
+I hope this publication will serve as a starting point for documenting my progress and looking back at how my understanding has evolved.
+
+My upcoming posts will be quite different from this introductory one. Rather than providing general overviews, I'd like to explore specific concepts, share personal projects and discuss the challenges I encounter while learning.
+
+What about you? Is there a subject you've always wanted to explore beyond the school curriculum?
+
+Thanks for reading, and see you in the next post!
+
+*Rodrigo*
