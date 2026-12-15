@@ -6,7 +6,7 @@ website:
   description: "Exploring knowledge beyond the classroom."
 
   navbar:
-  left:
+    left:
     - href: index.qmd
       text: Home
 
