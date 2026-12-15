@@ -1,12 +1,10 @@
 ---
-title: "The Beginning of a Learning Journey"
-description: "An introduction to my interests and approach to independent learning."
+title: "Compilation of knowledge"
+description: "A resume of my actual knowledge"
 author: "Rodrigo"
 date: "2026-12-15"
 categories:
   - Introduction
-  - Independent Learning
-  - Reflections
 ---
 
 ## Beyond the Classroom

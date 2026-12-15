@@ -6,12 +6,21 @@ website:
   description: "Exploring knowledge beyond the classroom."
 
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
+  left:
+    - href: index.qmd
+      text: Home
 
-      - href: about.qmd
-        text: About Me
+    - href: about.qmd
+      text: About Me
+
+    - href: projects.qmd
+      text: Projects
+
+    - href: learning.qmd
+      text: Projects
+
+    - href: CV.qmd
+      text: Projects
 
   page-footer:
     center: "Beyond the Curriculum"

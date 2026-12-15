@@ -2,11 +2,9 @@
 title: "About Me"
 ---
 
-# About Me
-
 ## Introduction
 
-Hi! I'm Rodrigo, a 16-year-old International Baccalaureate student from Spain with a particular interest in mathematics, physics, computer science and computational neuroscience.
+Hi! I'm Rodrigo, a 16-year-old International Baccalaureate student from Spain with an interest in mathematics, physics, computer science and computational neuroscience.
 
 I enjoy exploring subjects beyond the school curriculum, trying to understand their underlying principles and discovering connections between different fields of knowledge.
 
@@ -22,72 +20,30 @@ Rather than simply presenting a collection of achievements, I want this website 
 
 2026–2028 | Spain
 
-My current academic programme includes:
-
-- Mathematics: Analysis and Approaches HL
-- Physics HL
-- Chemistry SL
-
 Alongside my formal education, I independently explore mathematical and scientific topics beyond the IB curriculum.
 
 ## Academic Interests
 
-- **Mathematics:** mathematical reasoning, abstract structures, calculus and problem-solving.
-- **Physics:** mathematical modelling and the fundamental principles governing physical phenomena.
-- **Computer Science:** algorithms, programming and artificial intelligence.
-- **Computational Neuroscience:** mathematical and computational approaches to understanding the brain and cognition.
+- **Mathematics:** a wide range of mathematical topics, from calculus to Olympiad-style problems.
+- **Physics:** mainly classical mechanics.
+- **Computer Science:** learning new programming languages and designing interesting algorithms.
+- **Computational Neuroscience:** currently building the foundations necessary to explore this field with confidence.
 
 ## Independent Learning
 
-I use textbooks, university-level resources, online lectures and academic materials to explore subjects beyond my formal education.
+I use textbooks, university-level resources and online lectures to explore subjects beyond my formal education.
 
 Rather than following a strictly linear curriculum, I aim to develop a structured understanding of different disciplines and the connections between them.
 
-My approach involves studying theoretical concepts, working through exercises, exploring mathematical proofs and applying my knowledge to practical projects.
+My approach involves studying theoretical concepts, working through exercises and applying my knowledge to practical programming projects.
 
 I intend to document my progress through this website, including the resources I use, the difficulties I encounter and the concepts I am working to understand.
-
-## Technical Skills
-
-### Programming
-
-- Python
-
-### Development Tools
-
-- Linux (Ubuntu)
-- Git and GitHub
-- Visual Studio Code
-- Quarto
-
-### Scientific and Academic Writing
-
-- Markdown
-- LaTeX mathematical notation
-
-## Personal Projects
-
-### Tetris — Python
-
-A programming project focused on recreating the mechanics of Tetris while developing my understanding of programming and problem-solving.
-
-### Mathematical Knowledge Map
-
-An ongoing personal project aimed at organising mathematical disciplines, identifying their connections and developing a structured approach to independent mathematical learning.
-
-### Beyond the Curriculum
-
-A personal academic website built using Quarto and GitHub Pages to document my learning, projects and intellectual development.
-
-## Academic Achievements
-
-A record of my participation in academic competitions, educational programmes and other relevant academic experiences.
 
 ## Personal Interests
 
 Outside academics, I play competitive water polo. Balancing sport with my academic responsibilities is an important part of my personal development.
 
-I also enjoy exploring philosophical and scientific questions, particularly those related to intelligence, consciousness and the nature of knowledge.
+I also enjoy watching TV series to take a break from studying. From time to time, I become particularly interested in activities such as chess, solving different types of Rubik's cubes or working through complex puzzles.
 
 ## Future Directions
 
@@ -103,4 +59,4 @@ Beyond the Curriculum is an ongoing record of my academic and personal developme
 
 Its purpose is not only to document what I learn, but also to reflect on how I learn, share the resources I discover and make my experiences accessible to others interested in independent education.
 
-This website is a work in progress, just as my understanding of the subjects I explore continues to evolve.
+This website is still a work in progress, so some sections may be incomplete as I continue to develop and expand its content.
