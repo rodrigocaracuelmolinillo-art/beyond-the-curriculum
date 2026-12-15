@@ -9,9 +9,6 @@ categories:
   - Introduction
 ---
 
-
-# Compilation of Knowledge
-
 Hi! This is the first blog post I'm publishing on this website, so I'd like you to get to know me a little better.
 
 If you're here, you're probably interested in learning, which is part of our very human nature. So don't be afraid of being called a nerd for exploring the world we all live in and following your curiosity.
@@ -24,11 +21,11 @@ That's my perspective on learning. Interesting, huh?
 
 After almost a year of learning independently, one of the things I missed the most was having a clear path to follow. I had to explore different branches of knowledge, look for suitable textbooks and compare their contents.
 
-There are a few subjects I'd like to talk about and share my experiences with you.
+There are a few subjects I'd like to discuss, and I'd like to share my experiences with you.
 
 ## Mathematics — Beyond Numbers and Formulas
 
-I had always been good at maths since I was a kid and rarely needed to study it outside school, so I was surprised to discover a whole ocean of mathematical branches that I had never heard of.
+I've always been good at maths and rarely needed to study it outside school, so I was surprised to discover a whole ocean of mathematical branches that I had never heard of.
 
 I first started with "Marea Verde", an educational initiative that provides free learning materials, including resources that can help students prepare for the Spanish PAU (*Prueba de Acceso a la Universidad*), a university entrance examination in Spain.
 
@@ -38,21 +35,35 @@ After doing some more research, I discovered OpenStax, a website offering a wide
 
 I was surprised by how much material from the following two years of school I had managed to cover in just two months, so I decided to explore university-level mathematics.
 
-At first, I was completely lost. There are so many different ways to approach mathematics that I ended up exploring several university-level courses and resources, including MIT's materials on linear algebra and calculus.
+At first, I was completely lost. There are so many different ways to approach mathematics that I ended up exploring several university-level textbooks, courses and lecture notes, including:
 
-[Add the specific textbooks, courses and mathematical topics you have explored.]
+- *Introduction to Linear Algebra* (5th Edition) — Gilbert Strang.
+- *Apuntes de Ecuaciones Diferenciales Ordinarias* (2014) — ETS Arquitectura.
+- *Calculus* — Michael Spivak.
+- *Multivariable Calculus* — James Stewart.
+- *How to Prove It: A Structured Approach* — Daniel J. Velleman.
+- *Book of Proof* — Richard Hammack.
+- *Mathematics for Computer Science* — MIT.
+
+I haven't finished all of these resources yet, so you'll probably come across some blog posts about them in the future, where I'll share interesting concepts, challenging problems and my experience working through them.
+
+If you know of any effective ways to approach university-level mathematics in a structured manner, I'd really appreciate your recommendations!
+
+I'm currently focusing more on logic and mathematical proofs. After exploring several textbooks, I came to realise that understanding how to construct and interpret proofs is fundamental to developing a deeper understanding of mathematics.
+
+Rather than simply learning formulas and techniques, I want to understand the reasoning behind them and why they work. That's why I've decided to prioritise these mathematical foundations before moving further into more advanced topics.
 
 ### Mathematical Olympiads — A Different Way of Thinking
 
 A completely different approach to mathematics, and one that many people are unfamiliar with, can be found in mathematical Olympiads.
 
-Unlike conventional school mathematics, these competitions place greater emphasis on logical reasoning, creativity and problem-solving rather than the direct application of formulas. Of course, knowing certain mathematical techniques is essential, but it often takes a splash of creativity to combine them and find an elegant solution.
+Unlike conventional school mathematics, these competitions place greater emphasis on logical reasoning, creativity and problem-solving than on the direct application of formulas. Of course, knowing certain mathematical techniques is essential, but it often takes a splash of creativity to combine them and find an elegant solution.
 
-I had never explored this type of mathematics in depth before participating in the October Mathematics Contest, where I finished in fourteenth place. I was particularly pleased with this result considering my limited two weeks preparation.
+I had never explored this type of mathematics in depth before participating in the October Mathematics Contest, where I finished in fourteenth place. I was particularly pleased with this result, considering that I had only had two weeks to prepare.
 
 This experience made me realise how different mathematical problem-solving can be from simply working through a textbook. It also helped me identify areas in which I still need to improve.
 
-After this result, I've set myself an ambitious goal: winning the local mathematical Olympiad. To work towards it, I intend to solve problems from previous editions, learn new problem-solving techniques and develop my ability to construct rigorous mathematical proofs.
+Following this experience, I've set myself an ambitious goal: winning the local mathematical Olympiad. To work towards it, I intend to solve problems from previous editions, learn new problem-solving techniques and develop my ability to construct rigorous mathematical proofs.
 
 Regardless of the final result, I believe that preparing for these competitions will help me develop a deeper and more creative understanding of mathematics.
 
@@ -62,15 +73,17 @@ I started studying physics after working through the mathematics materials from 
 
 I learnt a lot from this book, as my previous physics education at secondary school had only covered a relatively small part of the subject. I had to start thinking about problems from a physicist's perspective, which I found particularly enjoyable.
 
-After that, I became concerned about gaps in my mathematical foundations, so I decided to wait until I felt better prepared to start the second volume.
+After that, I became concerned about gaps in my mathematical foundations, so I decided to wait until I was better prepared to start the second volume.
 
 At some point, I grew tired of studying only mathematics, so I thought about what I enjoyed most about physics: mechanics.
 
 After doing some research, I decided to focus more specifically on classical mechanics and found several interesting resources, including:
 
-[Add the classical mechanics textbooks and documents you are currently using.]
+- *Classical Mechanics* — John R. Taylor.
+- *Classical Dynamics* — David Tong.
+- *Manual de Mecánica Clásica* — Artemio González.
 
-I'm still working through these materials, so I'll probably write a future blog post about some of the interesting concepts I discover along the way.
+I'm still working through these materials, so I'll probably dedicate some future blog posts to particularly interesting concepts and problems I encounter along the way.
 
 ## Computer Science — Turning Ideas into Reality
 
