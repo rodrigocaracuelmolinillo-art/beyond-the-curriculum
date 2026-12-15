@@ -4,124 +4,103 @@
     "href": "about.html",
     "title": "About Me",
     "section": "",
-    "text": "Hi! I’m Rodrigo, a 16-year-old International Baccalaureate student from Spain with a particular interest in mathematics, physics, computer science and computational neuroscience.\nI enjoy exploring subjects beyond the school curriculum, trying to understand their underlying principles and discovering connections between different fields of knowledge.\nMy interests range from mathematical reasoning and programming to questions about intelligence, cognition and the human brain. Outside academics, I also play competitive water polo, which is an important part of my everyday life.\nI created Beyond the Curriculum to document my learning journey, share my personal projects and reflect on the challenges and discoveries I encounter along the way.\nRather than simply presenting a collection of achievements, I want this website to help other teenagers who are interested in building their own learning paths.\n\n\n\n\n\n2026–2028 | Spain\nMy current academic programme includes:\n\nMathematics: Analysis and Approaches HL\nPhysics HL\nChemistry SL\n\nAlongside my formal education, I independently explore mathematical and scientific topics beyond the IB curriculum.\n\n\n\n\n\nMathematics: mathematical reasoning, abstract structures, calculus and problem-solving.\nPhysics: mathematical modelling and the fundamental principles governing physical phenomena.\nComputer Science: algorithms, programming and artificial intelligence.\nComputational Neuroscience: mathematical and computational approaches to understanding the brain and cognition.\n\n\n\n\nI use textbooks, university-level resources, online lectures and academic materials to explore subjects beyond my formal education.\nRather than following a strictly linear curriculum, I aim to develop a structured understanding of different disciplines and the connections between them.\nMy approach involves studying theoretical concepts, working through exercises, exploring mathematical proofs and applying my knowledge to practical projects.\nI intend to document my progress through this website, including the resources I use, the difficulties I encounter and the concepts I am working to understand.\n\n\n\n\n\n\nPython\n\n\n\n\n\nLinux (Ubuntu)\nGit and GitHub\nVisual Studio Code\nQuarto\n\n\n\n\n\nMarkdown\nLaTeX mathematical notation\n\n\n\n\n\n\n\nA programming project focused on recreating the mechanics of Tetris while developing my understanding of programming and problem-solving.\n\n\n\nAn ongoing personal project aimed at organising mathematical disciplines, identifying their connections and developing a structured approach to independent mathematical learning.\n\n\n\nA personal academic website built using Quarto and GitHub Pages to document my learning, projects and intellectual development.\n\n\n\n\nA record of my participation in academic competitions, educational programmes and other relevant academic experiences.\n\n\n\nOutside academics, I play competitive water polo. Balancing sport with my academic responsibilities is an important part of my personal development.\nI also enjoy exploring philosophical and scientific questions, particularly those related to intelligence, consciousness and the nature of knowledge.\n\n\n\nI am particularly interested in the intersection of mathematics, computer science and neuroscience.\nIn the future, I would like to explore how mathematical and computational models can contribute to our understanding of intelligence, cognition and the human brain.\nAlthough my interests may evolve, my current objective is to develop the theoretical and practical foundations necessary to explore these questions in greater depth.\n\n\n\nBeyond the Curriculum is an ongoing record of my academic and personal development.\nIts purpose is not only to document what I learn, but also to reflect on how I learn, share the resources I discover and make my experiences accessible to others interested in independent education.\nThis website is a work in progress, just as my understanding of the subjects I explore continues to evolve."
+    "text": "Hi! I’m Rodrigo, a 16-year-old International Baccalaureate student from Spain with an interest in mathematics, physics, computer science and computational neuroscience.\nI enjoy exploring subjects beyond the school curriculum, trying to understand their underlying principles and discovering connections between different fields of knowledge.\nMy interests range from mathematical reasoning and programming to questions about intelligence, cognition and the human brain. Outside academics, I also play competitive water polo, which is an important part of my everyday life.\nI created Beyond the Curriculum to document my learning journey, share my personal projects and reflect on the challenges and discoveries I encounter along the way.\nRather than simply presenting a collection of achievements, I want this website to help other teenagers who are interested in building their own learning paths."
   },
   {
     "objectID": "about.html#introduction",
     "href": "about.html#introduction",
     "title": "About Me",
     "section": "",
-    "text": "Hi! I’m Rodrigo, a 16-year-old International Baccalaureate student from Spain with a particular interest in mathematics, physics, computer science and computational neuroscience.\nI enjoy exploring subjects beyond the school curriculum, trying to understand their underlying principles and discovering connections between different fields of knowledge.\nMy interests range from mathematical reasoning and programming to questions about intelligence, cognition and the human brain. Outside academics, I also play competitive water polo, which is an important part of my everyday life.\nI created Beyond the Curriculum to document my learning journey, share my personal projects and reflect on the challenges and discoveries I encounter along the way.\nRather than simply presenting a collection of achievements, I want this website to help other teenagers who are interested in building their own learning paths."
+    "text": "Hi! I’m Rodrigo, a 16-year-old International Baccalaureate student from Spain with an interest in mathematics, physics, computer science and computational neuroscience.\nI enjoy exploring subjects beyond the school curriculum, trying to understand their underlying principles and discovering connections between different fields of knowledge.\nMy interests range from mathematical reasoning and programming to questions about intelligence, cognition and the human brain. Outside academics, I also play competitive water polo, which is an important part of my everyday life.\nI created Beyond the Curriculum to document my learning journey, share my personal projects and reflect on the challenges and discoveries I encounter along the way.\nRather than simply presenting a collection of achievements, I want this website to help other teenagers who are interested in building their own learning paths."
   },
   {
     "objectID": "about.html#education",
     "href": "about.html#education",
     "title": "About Me",
-    "section": "",
-    "text": "2026–2028 | Spain\nMy current academic programme includes:\n\nMathematics: Analysis and Approaches HL\nPhysics HL\nChemistry SL\n\nAlongside my formal education, I independently explore mathematical and scientific topics beyond the IB curriculum."
+    "section": "Education",
+    "text": "Education\n\nInternational Baccalaureate Diploma Programme\n2026–2028 | Spain\nAlongside my formal education, I independently explore mathematical and scientific topics beyond the IB curriculum."
   },
   {
     "objectID": "about.html#academic-interests",
     "href": "about.html#academic-interests",
     "title": "About Me",
-    "section": "",
-    "text": "Mathematics: mathematical reasoning, abstract structures, calculus and problem-solving.\nPhysics: mathematical modelling and the fundamental principles governing physical phenomena.\nComputer Science: algorithms, programming and artificial intelligence.\nComputational Neuroscience: mathematical and computational approaches to understanding the brain and cognition."
+    "section": "Academic Interests",
+    "text": "Academic Interests\n\nMathematics: a wide range of mathematical topics, from calculus to Olympiad-style problems.\nPhysics: mainly classical mechanics.\nComputer Science: learning new programming languages and designing interesting algorithms.\nComputational Neuroscience: currently building the foundations necessary to explore this field with confidence."
   },
   {
     "objectID": "about.html#independent-learning",
     "href": "about.html#independent-learning",
     "title": "About Me",
-    "section": "",
-    "text": "I use textbooks, university-level resources, online lectures and academic materials to explore subjects beyond my formal education.\nRather than following a strictly linear curriculum, I aim to develop a structured understanding of different disciplines and the connections between them.\nMy approach involves studying theoretical concepts, working through exercises, exploring mathematical proofs and applying my knowledge to practical projects.\nI intend to document my progress through this website, including the resources I use, the difficulties I encounter and the concepts I am working to understand."
-  },
-  {
-    "objectID": "about.html#technical-skills",
-    "href": "about.html#technical-skills",
-    "title": "About Me",
-    "section": "",
-    "text": "Python\n\n\n\n\n\nLinux (Ubuntu)\nGit and GitHub\nVisual Studio Code\nQuarto\n\n\n\n\n\nMarkdown\nLaTeX mathematical notation"
-  },
-  {
-    "objectID": "about.html#personal-projects",
-    "href": "about.html#personal-projects",
-    "title": "About Me",
-    "section": "",
-    "text": "A programming project focused on recreating the mechanics of Tetris while developing my understanding of programming and problem-solving.\n\n\n\nAn ongoing personal project aimed at organising mathematical disciplines, identifying their connections and developing a structured approach to independent mathematical learning.\n\n\n\nA personal academic website built using Quarto and GitHub Pages to document my learning, projects and intellectual development."
-  },
-  {
-    "objectID": "about.html#academic-achievements",
-    "href": "about.html#academic-achievements",
-    "title": "About Me",
-    "section": "",
-    "text": "A record of my participation in academic competitions, educational programmes and other relevant academic experiences."
+    "section": "Independent Learning",
+    "text": "Independent Learning\nI use textbooks, university-level resources and online lectures to explore subjects beyond my formal education.\nRather than following a strictly linear curriculum, I aim to develop a structured understanding of different disciplines and the connections between them.\nMy approach involves studying theoretical concepts, working through exercises and applying my knowledge to practical programming projects.\nI intend to document my progress through this website, including the resources I use, the difficulties I encounter and the concepts I am working to understand."
   },
   {
     "objectID": "about.html#personal-interests",
     "href": "about.html#personal-interests",
     "title": "About Me",
-    "section": "",
-    "text": "Outside academics, I play competitive water polo. Balancing sport with my academic responsibilities is an important part of my personal development.\nI also enjoy exploring philosophical and scientific questions, particularly those related to intelligence, consciousness and the nature of knowledge."
+    "section": "Personal Interests",
+    "text": "Personal Interests\nOutside academics, I play competitive water polo. Balancing sport with my academic responsibilities is an important part of my personal development.\nI also enjoy watching TV series to take a break from studying. From time to time, I become particularly interested in activities such as chess, solving different types of Rubik’s cubes or working through complex puzzles."
   },
   {
     "objectID": "about.html#future-directions",
     "href": "about.html#future-directions",
     "title": "About Me",
-    "section": "",
-    "text": "I am particularly interested in the intersection of mathematics, computer science and neuroscience.\nIn the future, I would like to explore how mathematical and computational models can contribute to our understanding of intelligence, cognition and the human brain.\nAlthough my interests may evolve, my current objective is to develop the theoretical and practical foundations necessary to explore these questions in greater depth."
+    "section": "Future Directions",
+    "text": "Future Directions\nI am particularly interested in the intersection of mathematics, computer science and neuroscience.\nIn the future, I would like to explore how mathematical and computational models can contribute to our understanding of intelligence, cognition and the human brain.\nAlthough my interests may evolve, my current objective is to develop the theoretical and practical foundations necessary to explore these questions in greater depth."
   },
   {
     "objectID": "about.html#about-this-blog",
     "href": "about.html#about-this-blog",
     "title": "About Me",
-    "section": "",
-    "text": "Beyond the Curriculum is an ongoing record of my academic and personal development.\nIts purpose is not only to document what I learn, but also to reflect on how I learn, share the resources I discover and make my experiences accessible to others interested in independent education.\nThis website is a work in progress, just as my understanding of the subjects I explore continues to evolve."
+    "section": "About This Blog",
+    "text": "About This Blog\nBeyond the Curriculum is an ongoing record of my academic and personal development.\nIts purpose is not only to document what I learn, but also to reflect on how I learn, share the resources I discover and make my experiences accessible to others interested in independent education.\nThis website is still a work in progress, so some sections may be incomplete as I continue to develop and expand its content."
   },
   {
     "objectID": "posts/the-beginning/index.html",
     "href": "posts/the-beginning/index.html",
-    "title": "The Beginning of a Learning Journey",
+    "title": "Compilation of knowledge",
     "section": "",
     "text": "Write your introduction here."
   },
   {
     "objectID": "posts/the-beginning/index.html#beyond-the-classroom",
     "href": "posts/the-beginning/index.html#beyond-the-classroom",
-    "title": "The Beginning of a Learning Journey",
+    "title": "Compilation of knowledge",
     "section": "",
     "text": "Write your introduction here."
   },
   {
     "objectID": "posts/the-beginning/index.html#who-am-i",
     "href": "posts/the-beginning/index.html#who-am-i",
-    "title": "The Beginning of a Learning Journey",
+    "title": "Compilation of knowledge",
     "section": "Who Am I?",
     "text": "Who Am I?\nIntroduce yourself and your interests."
   },
   {
     "objectID": "posts/the-beginning/index.html#my-approach-to-learning",
     "href": "posts/the-beginning/index.html#my-approach-to-learning",
-    "title": "The Beginning of a Learning Journey",
+    "title": "Compilation of knowledge",
     "section": "My Approach to Learning",
     "text": "My Approach to Learning\nDescribe your philosophy of learning."
   },
   {
     "objectID": "posts/the-beginning/index.html#the-purpose-of-this-blog",
     "href": "posts/the-beginning/index.html#the-purpose-of-this-blog",
-    "title": "The Beginning of a Learning Journey",
+    "title": "Compilation of knowledge",
     "section": "The Purpose of This Blog",
     "text": "The Purpose of This Blog\nExplain why you want to document your progress."
   },
   {
     "objectID": "posts/the-beginning/index.html#what-can-you-expect",
     "href": "posts/the-beginning/index.html#what-can-you-expect",
-    "title": "The Beginning of a Learning Journey",
+    "title": "Compilation of knowledge",
     "section": "What Can You Expect?",
     "text": "What Can You Expect?\nIntroduce your future publications."
   },
   {
     "objectID": "posts/the-beginning/index.html#the-beginning-of-a-journey",
     "href": "posts/the-beginning/index.html#the-beginning-of-a-journey",
-    "title": "The Beginning of a Learning Journey",
+    "title": "Compilation of knowledge",
     "section": "The Beginning of a Journey",
     "text": "The Beginning of a Journey\nWrite your final reflection."
   },
@@ -130,6 +109,6 @@
     "href": "index.html",
     "title": "Beyond the Curriculum",
     "section": "",
-    "text": "Welcome to Beyond the Curriculum.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nThe Beginning of a Learning Journey\n\n\n\nIntroduction\n\nIndependent Learning\n\nReflections\n\n\n\n\nAn introduction to my interests and approach to independent learning.\n\n\n\n\n\n\nDec 15, 2026\n\n\nRodrigo\n\n\n\n\n\nNo matching items"
+    "text": "Welcome to Beyond the Curriculum.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCompilation of knowledge\n\n\n\nIntroduction\n\n\n\n\nA resume of my actual knowledge\n\n\n\n\n\n\nDec 15, 2026\n\n\nRodrigo\n\n\n\n\n\nNo matching items"
   }
 ]
