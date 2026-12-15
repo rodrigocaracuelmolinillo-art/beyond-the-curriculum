@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".6">
+      <stop stop-color="#08112c"/>
+      <stop offset=".46" stop-color="#0d2051"/>
+      <stop offset="1" stop-color="#241555"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#255df7" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#255df7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#7193fa" stroke-opacity=".23"/>
+      <circle r="1.5" fill="#b9d1ff" opacity=".6"/>
+    </pattern>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="0" x2="640">
+      <stop stop-color="#266bfe"/>
+      <stop offset=".35" stop-color="#65edff"/>
+      <stop offset=".68" stop-color="#547aff"/>
+      <stop offset="1" stop-color="#c697ff"/>
+    </linearGradient>
+    <path id="line" d="M-400 74C-215 65 -75 343 78 188S249 -62 414 105S655 319 920 25" stroke="url(#wave)" stroke-width="1.45"/>
+    <g id="four">
+      <use href="#line"/>
+      <use href="#line" transform="translate(4 7) scale(1 .978)"/>
+      <use href="#line" transform="translate(8 14) scale(1 .956)"/>
+      <use href="#line" transform="translate(12 21) scale(1 .934)"/>
+    </g>
+    <g id="row">
+      <use href="#four"/>
+      <use href="#four" transform="translate(16 28) scale(1 .912)"/>
+      <use href="#four" transform="translate(32 54) scale(1 .832)"/>
+      <use href="#four" transform="translate(48 77) scale(1 .76)"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H640V400H0Z"/>
+  <ellipse cx="227" cy="170" rx="310" ry="240" fill="url(#light)"/>
+  <path fill="url(#grid)" d="M0 0H640V400H0Z"/>
+  <g transform="translate(-24 33) rotate(-8 320 200)">
+    <use href="#row"/>
+    <use href="#row" transform="translate(64 99) scale(1 .69)" opacity=".85"/>
+    <use href="#row" transform="translate(128 167) scale(1 .48)" opacity=".67"/>
+    <use href="#row" transform="translate(192 214) scale(1 .33)" opacity=".6"/>
+    <use href="#row" transform="translate(256 247) scale(1 .23)" opacity=".45"/>
+  </g>
+  <g opacity=".65" transform="translate(580 385) rotate(181)">
+    <use href="#row"/>
+    <use href="#row" transform="translate(64 99) scale(1 .69)" opacity=".72"/>
+    <use href="#row" transform="translate(128 167) scale(1 .48)" opacity=".45"/>
+  </g>
+</svg>
