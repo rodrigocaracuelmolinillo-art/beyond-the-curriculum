@@ -1,15 +1,37 @@
 ---
-title: "Beyond the Curriculum"
-subtitle: "A journey through curiosity, discovery and independent learning."
+pagetitle: "Beyond the Curriculum"
 listing:
   contents: posts
   sort: "date desc"
   type: default
+  fields: [image, date, author, reading-time, title, description, categories]
+  image-align: left
   categories: true
   sort-ui: true
   filter-ui: true
 page-layout: full
-title-block-banner: true
+body-classes: home
+toc: false
+language:
+  listing-page-filter: "Filter articles"
+  listing-page-order-by: "Sort by"
 ---
 
-Welcome to Beyond the Curriculum.
+<header id="title-block-header" class="quarto-title-block hero">
+::: {.hero-copy}
+
+<h1 class="title"><span class="eyebrow">Welcome to</span> <span class="headline">Beyond the</span> <span class="headline accent">Curriculum.</span></h1>
+
+A journey through curiosity, discovery and independent learning.
+
+[Explore articles []{.bi .bi-arrow-down}](#articles){.action .primary} [About me []{.bi .bi-arrow-up-right}](about.qmd){.action .secondary}
+:::
+
+```{=html}
+<canvas class="knot" width="800" height="600" aria-hidden="true"></canvas>
+<script defer src="assets/knot.js"></script>
+<script defer src="assets/listing.js"></script>
+```
+</header>
+
+## Latest articles {#articles .unlisted .unnumbered .no-anchor}

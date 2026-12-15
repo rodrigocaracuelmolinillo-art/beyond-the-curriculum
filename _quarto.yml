@@ -1,26 +1,28 @@
 project:
   type: website
+  resources:
+    - assets/
 
 website:
   title: "Beyond the Curriculum"
   description: "Exploring knowledge beyond the classroom."
+  favicon: assets/orbit.svg
 
   navbar:
-    left:
-    - href: index.qmd
-      text: Home
-
-    - href: about.qmd
-      text: About Me
-
-    - href: projects.qmd
-      text: Projects
-
-    - href: learning.qmd
-      text: Projects
-
-    - href: CV.qmd
-      text: Projects
+    pinned: true
+    logo: assets/orbit.svg
+    logo-alt: "Home"
+    right:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About Me
+      - href: projects.qmd
+        text: Projects
+      - href: learning.qmd
+        text: Learning
+      - href: CV.qmd
+        text: CV
 
   page-footer:
     center: "Beyond the Curriculum"
@@ -28,9 +30,13 @@ website:
 format:
   html:
     theme:
-      light: flatly
-      dark: darkly
+      dark: [default, dark.scss]
+      light: [default, light.scss]
     css: styles.css
     toc: true
+    grid:
+      body-width: 720px
+      margin-width: 245px
+      gutter-width: 1.35rem
 
 lang: en
