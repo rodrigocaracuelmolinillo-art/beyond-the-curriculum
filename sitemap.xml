@@ -1,15 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/index.html</loc>
-    <lastmod>2026-12-15T12:37:09.491Z</lastmod>
+    <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/learning.html</loc>
+    <lastmod>2026-12-15T15:52:06.908Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/about.html</loc>
+    <lastmod>2026-12-15T13:40:28.603Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/CV.html</loc>
+    <lastmod>2026-12-15T15:52:06.912Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/projects.html</loc>
+    <lastmod>2026-12-15T15:52:06.908Z</lastmod>
   </url>
   <url>
     <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/posts/the-beginning/index.html</loc>
     <lastmod>2026-12-15T12:37:09.493Z</lastmod>
   </url>
   <url>
-    <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/about.html</loc>
-    <lastmod>2026-12-15T13:40:28.603Z</lastmod>
+    <loc>https://rodrigocaracuelmolinillo-art.github.io/beyond-the-curriculum/index.html</loc>
+    <lastmod>2026-12-15T12:37:09.491Z</lastmod>
   </url>
 </urlset>
