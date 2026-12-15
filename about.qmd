@@ -1,0 +1,26 @@
+---
+title: "About Me"
+---
+
+## Introduction
+
+*Introduce yourself.*
+
+## Academic Interests
+
+- Mathematics
+- Physics
+- Computer Science
+- Computational Neuroscience
+
+## Independent Learning
+
+*Describe your approach to independent learning.*
+
+## Personal Interests
+
+*Describe your interests outside academics.*
+
+## About This Blog
+
+*Explain the purpose of Beyond the Curriculum.*

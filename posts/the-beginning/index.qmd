@@ -1,0 +1,34 @@
+---
+title: "The Beginning of a Learning Journey"
+description: "An introduction to my interests and approach to independent learning."
+author: "Rodrigo"
+date: "2026-12-15"
+categories:
+  - Introduction
+  - Independent Learning
+  - Reflections
+---
+
+## Beyond the Classroom
+
+*Write your introduction here.*
+
+## Who Am I?
+
+*Introduce yourself and your interests.*
+
+## My Approach to Learning
+
+*Describe your philosophy of learning.*
+
+## The Purpose of This Blog
+
+*Explain why you want to document your progress.*
+
+## What Can You Expect?
+
+*Introduce your future publications.*
+
+## The Beginning of a Journey
+
+*Write your final reflection.*
