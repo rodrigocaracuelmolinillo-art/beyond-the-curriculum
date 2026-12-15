@@ -58,57 +58,57 @@
   {
     "objectID": "posts/the-beginning/index.html",
     "href": "posts/the-beginning/index.html",
-    "title": "Compilation of knowledge",
+    "title": "Compilation of Knowledge",
     "section": "",
-    "text": "Write your introduction here."
+    "text": "Hi! This is the first blog post I’m publishing on this website, so I’d like you to get to know me a little better.\nIf you’re here, you’re probably interested in learning, which is part of our very human nature. So don’t be afraid of being called a nerd for exploring the world we all live in and following your curiosity.\nFor most of my childhood, I spent a lot of time playing video games as a way to escape reality. However, I eventually realised that this was not how I wanted to live my life, and I remembered my younger self, eager to learn everything he could about the world, guided by pure curiosity.\nAfter gradually rediscovering that curiosity at the age of 15, I realised that school alone wasn’t enough for what I wanted to learn. Although schools can offer additional support to gifted students, teachers have to deal with many students and cannot always devote enough time to someone who simply wants to “know more”.\nThat’s my perspective on learning. Interesting, huh?\nAfter almost a year of learning independently, one of the things I missed the most was having a clear path to follow. I had to explore different branches of knowledge, look for suitable textbooks and compare their contents.\nThere are a few subjects I’d like to discuss, and I’d like to share my experiences with you."
   },
   {
-    "objectID": "posts/the-beginning/index.html#beyond-the-classroom",
-    "href": "posts/the-beginning/index.html#beyond-the-classroom",
-    "title": "Compilation of knowledge",
-    "section": "",
-    "text": "Write your introduction here."
+    "objectID": "posts/the-beginning/index.html#mathematics-beyond-numbers-and-formulas",
+    "href": "posts/the-beginning/index.html#mathematics-beyond-numbers-and-formulas",
+    "title": "Compilation of Knowledge",
+    "section": "Mathematics — Beyond Numbers and Formulas",
+    "text": "Mathematics — Beyond Numbers and Formulas\nI’ve always been good at maths and rarely needed to study it outside school, so I was surprised to discover a whole ocean of mathematical branches that I had never heard of.\nI first started with “Marea Verde”, an educational initiative that provides free learning materials, including resources that can help students prepare for the Spanish PAU (Prueba de Acceso a la Universidad), a university entrance examination in Spain.\nI found a ton of documents explaining different topics, which I found relatively easy to work through in about a month. I then practised some past exam papers and was pleased with my results. However, I still felt that something was missing.\nAfter doing some more research, I discovered OpenStax, a website offering a wide range of educational materials, including textbooks on precalculus and calculus. I worked through these resources and marked them as completed on my personal learning roadmap.\nI was surprised by how much material from the following two years of school I had managed to cover in just two months, so I decided to explore university-level mathematics.\nAt first, I was completely lost. There are so many different ways to approach mathematics that I ended up exploring several university-level textbooks, courses and lecture notes, including:\n\nIntroduction to Linear Algebra (5th Edition) — Gilbert Strang.\nApuntes de Ecuaciones Diferenciales Ordinarias (2014) — ETS Arquitectura.\nCalculus — Michael Spivak.\nMultivariable Calculus — James Stewart.\nHow to Prove It: A Structured Approach — Daniel J. Velleman.\nBook of Proof — Richard Hammack.\nMathematics for Computer Science — MIT.\n\nI haven’t finished all of these resources yet, so you’ll probably come across some blog posts about them in the future, where I’ll share interesting concepts, challenging problems and my experience working through them.\nIf you know of any effective ways to approach university-level mathematics in a structured manner, I’d really appreciate your recommendations!\nI’m currently focusing more on logic and mathematical proofs. After exploring several textbooks, I came to realise that understanding how to construct and interpret proofs is fundamental to developing a deeper understanding of mathematics.\nRather than simply learning formulas and techniques, I want to understand the reasoning behind them and why they work. That’s why I’ve decided to prioritise these mathematical foundations before moving further into more advanced topics.\n\nMathematical Olympiads — A Different Way of Thinking\nA completely different approach to mathematics, and one that many people are unfamiliar with, can be found in mathematical Olympiads.\nUnlike conventional school mathematics, these competitions place greater emphasis on logical reasoning, creativity and problem-solving than on the direct application of formulas. Of course, knowing certain mathematical techniques is essential, but it often takes a splash of creativity to combine them and find an elegant solution.\nI had never explored this type of mathematics in depth before participating in the October Mathematics Contest, where I finished in fourteenth place. I was particularly pleased with this result, considering that I had only had two weeks to prepare.\nThis experience made me realise how different mathematical problem-solving can be from simply working through a textbook. It also helped me identify areas in which I still need to improve.\nFollowing this experience, I’ve set myself an ambitious goal: winning the local mathematical Olympiad. To work towards it, I intend to solve problems from previous editions, learn new problem-solving techniques and develop my ability to construct rigorous mathematical proofs.\nRegardless of the final result, I believe that preparing for these competitions will help me develop a deeper and more creative understanding of mathematics."
   },
   {
-    "objectID": "posts/the-beginning/index.html#who-am-i",
-    "href": "posts/the-beginning/index.html#who-am-i",
-    "title": "Compilation of knowledge",
-    "section": "Who Am I?",
-    "text": "Who Am I?\nIntroduce yourself and your interests."
+    "objectID": "posts/the-beginning/index.html#physics-understanding-the-world-through-mathematics",
+    "href": "posts/the-beginning/index.html#physics-understanding-the-world-through-mathematics",
+    "title": "Compilation of Knowledge",
+    "section": "Physics — Understanding the World Through Mathematics",
+    "text": "Physics — Understanding the World Through Mathematics\nI started studying physics after working through the mathematics materials from Marea Verde. I began with the first volume of OpenStax’s physics textbook, which, in my opinion, contains a ton of examples, great explanations and a wide variety of exercises.\nI learnt a lot from this book, as my previous physics education at secondary school had only covered a relatively small part of the subject. I had to start thinking about problems from a physicist’s perspective, which I found particularly enjoyable.\nAfter that, I became concerned about gaps in my mathematical foundations, so I decided to wait until I was better prepared to start the second volume.\nAt some point, I grew tired of studying only mathematics, so I thought about what I enjoyed most about physics: mechanics.\nAfter doing some research, I decided to focus more specifically on classical mechanics and found several interesting resources, including:\n\nClassical Mechanics — John R. Taylor.\nClassical Dynamics — David Tong.\nManual de Mecánica Clásica — Artemio González.\n\nI’m still working through these materials, so I’ll probably dedicate some future blog posts to particularly interesting concepts and problems I encounter along the way."
   },
   {
-    "objectID": "posts/the-beginning/index.html#my-approach-to-learning",
-    "href": "posts/the-beginning/index.html#my-approach-to-learning",
-    "title": "Compilation of knowledge",
-    "section": "My Approach to Learning",
-    "text": "My Approach to Learning\nDescribe your philosophy of learning."
+    "objectID": "posts/the-beginning/index.html#computer-science-turning-ideas-into-reality",
+    "href": "posts/the-beginning/index.html#computer-science-turning-ideas-into-reality",
+    "title": "Compilation of Knowledge",
+    "section": "Computer Science — Turning Ideas into Reality",
+    "text": "Computer Science — Turning Ideas into Reality\nI started programming when I was 12 because I wanted to become a computer engineer, but I progressed quite slowly because I lacked motivation.\nAt first, I was simply learning the basics of Python through a course my parents had paid for: Python Tutor.\nSlowly but steadily, by the age of 15, I had developed a fairly good foundation in Python. I then started learning Pygame and watching YouTube tutorials on web development so that I could create my own website.\nI built it after spending a few months learning HTML and SQL. However, it was almost identical to the one shown in the tutorial, so I don’t consider it original enough to share here.\nAfter building that website, I worked on a Tetris project with a friend. I’m currently becoming more comfortable with Java and SciPy while learning JavaScript and TypeScript, hoping to build something more complex on my own in the future.\nI mainly use official documentation and online resources to learn these technologies, although I’m still exploring whether there are more effective ways to learn them.\nIf you know any particularly useful resources, I’d love to hear your recommendations!"
   },
   {
-    "objectID": "posts/the-beginning/index.html#the-purpose-of-this-blog",
-    "href": "posts/the-beginning/index.html#the-purpose-of-this-blog",
-    "title": "Compilation of knowledge",
-    "section": "The Purpose of This Blog",
-    "text": "The Purpose of This Blog\nExplain why you want to document your progress."
+    "objectID": "posts/the-beginning/index.html#connecting-the-dots",
+    "href": "posts/the-beginning/index.html#connecting-the-dots",
+    "title": "Compilation of Knowledge",
+    "section": "Connecting the Dots",
+    "text": "Connecting the Dots\nYou may be wondering what the purpose behind all this studying is, and that’s a reasonable question.\nI’m trying to build a solid foundation before exploring the subject I’d really like to study: computational neuroscience.\nThis is a complex field that requires a deep understanding of several disciplines, as it brings together mathematics, computer science, physics and biology.\nAnother question you might ask is: why am I not studying much biology yet?\nAlthough understanding the biological mechanisms of the nervous system is essential to computational neuroscience, I’ve decided to prioritise mathematical and computational foundations for now.\nEventually, I’ll also need to study neurobiology and neuronal physiology to understand what the computational models are actually attempting to explain."
   },
   {
-    "objectID": "posts/the-beginning/index.html#what-can-you-expect",
-    "href": "posts/the-beginning/index.html#what-can-you-expect",
-    "title": "Compilation of knowledge",
-    "section": "What Can You Expect?",
-    "text": "What Can You Expect?\nIntroduce your future publications."
+    "objectID": "posts/the-beginning/index.html#how-do-i-actually-learn",
+    "href": "posts/the-beginning/index.html#how-do-i-actually-learn",
+    "title": "Compilation of Knowledge",
+    "section": "How Do I Actually Learn?",
+    "text": "How Do I Actually Learn?\nI don’t follow a fixed learning method, as I tend to adapt my approach to the subject.\nBefore starting, I usually look at a brief outline of what I’m going to learn to get a general understanding of the topic. Then, I tend to follow these steps:\n\nTry to solve problems independently, even when I have no idea how to approach them.\nWork through textbooks, taking breaks to create my own exercises and think about how the concepts could be applied in practice.\nSolve a ton of creative and challenging problems rather than relying exclusively on repetitive exercises.\nRevisit chapters when necessary and explore questions that are not answered in the book.\n\nOf course, this method is still a work in progress. What works for me might not necessarily work for everyone, and different subjects often require different approaches."
   },
   {
-    "objectID": "posts/the-beginning/index.html#the-beginning-of-a-journey",
-    "href": "posts/the-beginning/index.html#the-beginning-of-a-journey",
-    "title": "Compilation of knowledge",
-    "section": "The Beginning of a Journey",
-    "text": "The Beginning of a Journey\nWrite your final reflection."
+    "objectID": "posts/the-beginning/index.html#whats-next",
+    "href": "posts/the-beginning/index.html#whats-next",
+    "title": "Compilation of Knowledge",
+    "section": "What’s Next?",
+    "text": "What’s Next?\nI still have a long way to go before achieving my goals, but I don’t want to give up on the curiosity that I rediscovered.\nI hope this publication will serve as a starting point for documenting my progress and looking back at how my understanding has evolved.\nMy upcoming posts will be quite different from this introductory one. Rather than providing general overviews, I’d like to explore specific concepts, share personal projects and discuss the challenges I encounter while learning.\nWhat about you? Is there a subject you’ve always wanted to explore beyond the school curriculum?\nThanks for reading, and see you in the next post!\nRodrigo"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Beyond the Curriculum",
     "section": "",
-    "text": "Welcome to Beyond the Curriculum.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCompilation of knowledge\n\n\n\nIntroduction\n\n\n\n\nA resume of my actual knowledge\n\n\n\n\n\n\nDec 15, 2026\n\n\nRodrigo\n\n\n\n\n\nNo matching items"
+    "text": "Welcome to Beyond the Curriculum.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCompilation of Knowledge\n\n\n\nIndependent Learning\n\nAcademic Progress\n\nIntroduction\n\n\n\n\nAn overview of my current knowledge and a starting point for my independent learning journey.\n\n\n\n\n\n\nDec 15, 2026\n\n\nRodrigo\n\n\n\n\n\nNo matching items"
   }
 ]
